@@ -1,5 +1,6 @@
 # 🔎 VeriLensAI
 
+
 ## 🧠 AI-Powered News Verification, Credibility Analysis & Misinformation Intelligence Platform
 
 VeriLensAI is a next-generation news verification platform designed to analyze online content through linguistic analysis, source credibility assessment, evidence retrieval, fact-check matching, and explainable scoring. The platform combines interpretable machine learning with independent evidence and source signals to provide transparent verification results.
@@ -7,7 +8,6 @@ VeriLensAI is a next-generation news verification platform designed to analyze o
 Built with React, TypeScript, TanStack Start, Tailwind CSS, Supabase, and Recharts, VeriLensAI provides an interactive workspace for analyzing news articles, reviewing claims, examining supporting or contradicting evidence, exploring source credibility, and monitoring verification analytics.
 
 ---
-
 
 <img width="1887" height="918" alt="Image" src="https://github.com/user-attachments/assets/fc0efca7-179e-4da4-a799-d7251ab21025" />
 
@@ -138,7 +138,6 @@ Built with React, TypeScript, TanStack Start, Tailwind CSS, Supabase, and Rechar
 * 🚀 Modern Full-Stack Architecture
 
 ---
-
 
 ## 🌟 Vision
 
