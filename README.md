@@ -124,7 +124,6 @@ Built with React, TypeScript, TanStack Start, Tailwind CSS, Supabase, and Rechar
 * Prettier
 * Zod
 
----
 
 # 🎯 Highlights
 
@@ -137,7 +136,6 @@ Built with React, TypeScript, TanStack Start, Tailwind CSS, Supabase, and Rechar
 * 📚 Persistent Analysis History
 * 🚀 Modern Full-Stack Architecture
 
----
 
 ## 🌟 Vision
 
@@ -145,7 +143,5 @@ VeriLensAI aims to improve digital information trust by combining explainable ma
 
 VeriLensAI demonstrates practical expertise in AI Engineering, NLP, Explainable AI, Full-Stack Development, Data Analytics, and Evidence-Based Information Verification.
 
-
 ## Check out :
-
    https://verilens-ai.lovable.app/
